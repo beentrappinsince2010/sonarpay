@@ -1,0 +1,11 @@
+aiohttp
+discord.py
+base58
+pynacl
+python-dotenv
+motor
+web3
+eth-account
+cryptography
+requests
+rich
